@@ -1,7 +1,6 @@
 package com.androsa.doiamornament.block;
 
 import com.androsa.doiamornament.TFOrnamentBuilder;
-import com.androsa.ornamental.blocks.OrnamentPole;
 import com.androsa.ornamental.blocks.OrnamentSupport;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.entity.player.Player;
@@ -34,7 +33,7 @@ public class OrnamentTFSupport extends OrnamentSupport {
 
 	@Override
 	@Deprecated
-	public VoxelShape getOcclusionShape(BlockState state, BlockGetter getter, BlockPos pos) {
-		return !tfBuilder.occlusion ? Shapes.empty() : super.getOcclusionShape(state, getter, pos);
+	public VoxelShape getOcclusionShape(BlockState state) {
+		return !tfBuilder.occlusion ? Shapes.empty() : super.getOcclusionShape(state);
 	}
 }

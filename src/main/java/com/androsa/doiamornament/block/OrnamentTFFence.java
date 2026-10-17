@@ -33,7 +33,7 @@ public class OrnamentTFFence extends OrnamentFence {
 
 	@Override
 	@Deprecated
-	public VoxelShape getOcclusionShape(BlockState state, BlockGetter getter, BlockPos pos) {
-		return !tfBuilder.occlusion ? Shapes.empty() : super.getOcclusionShape(state, getter, pos);
+	public VoxelShape getOcclusionShape(BlockState state) {
+		return !tfBuilder.occlusion ? Shapes.empty() : super.getOcclusionShape(state);
 	}
 }

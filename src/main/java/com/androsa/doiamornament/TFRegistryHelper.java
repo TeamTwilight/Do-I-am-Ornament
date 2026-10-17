@@ -5,7 +5,6 @@ import com.androsa.doiamornament.data.BlockTagGenerator;
 import com.androsa.doiamornament.data.ItemTagGenerator;
 import com.androsa.ornamental.registry.helper.MasterRegistryHelper;
 import com.google.common.collect.Lists;
-import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
@@ -15,7 +14,7 @@ import java.util.function.Supplier;
 
 public class TFRegistryHelper extends MasterRegistryHelper {
 
-    public TFRegistryHelper(DeferredRegister<Block> blockreg, DeferredRegister<Item> itemreg) {
+    public TFRegistryHelper(DeferredRegister.Blocks blockreg, DeferredRegister.Items itemreg) {
         super(blockreg, itemreg);
     }
 
