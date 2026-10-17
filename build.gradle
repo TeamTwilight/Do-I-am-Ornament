@@ -3,7 +3,7 @@ plugins {
     id 'eclipse'
     id 'idea'
     id 'maven-publish'
-    id 'net.neoforged.gradle.userdev' version '7.0.145'
+    id 'net.neoforged.gradle.userdev' version '7.1.21'
 }
 
 def secrets = new Properties()
@@ -39,7 +39,7 @@ base {
     archivesName = project.archive_name
 }
 
-java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+java.toolchain.languageVersion = JavaLanguageVersion.of(25)
 
 runs {
     configureEach {
@@ -53,7 +53,7 @@ runs {
         systemProperty 'forge.enabledGameTestNamespaces', project.archive_name
     }
 
-    data {
+    clientData {
         workingDirectory project.file('run-data')
         programArguments.addAll '--mod', 'doiamornament', '--all', '--output', file('src/generated/resources/').getAbsolutePath(), '--existing', file('src/main/resources/').getAbsolutePath(), '--existing-mod', 'ornamental', '--existing-mod', 'twilightforest'
     }
@@ -68,7 +68,7 @@ dependencies {
     implementation "net.neoforged:neoforge:${project.artifactor_forge_version}"
 
     implementation "androsa:ornamental:${ornamental_version}"
-    implementation "team-twilight:twilightforest:${tf_version}:universal"
+    implementation "team-twilight:twilightforest:${tf_version}"
 }
 
 // Example for how to get properties into the manifest for reading by the runtime..
