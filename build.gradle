@@ -55,7 +55,7 @@ runs {
 
     clientData {
         workingDirectory project.file('run-data')
-        programArguments.addAll '--mod', 'doiamornament', '--all', '--output', file('src/generated/resources/').getAbsolutePath(), '--existing', file('src/main/resources/').getAbsolutePath(), '--existing-mod', 'ornamental', '--existing-mod', 'twilightforest'
+        programArguments.addAll '--mod', 'doiamornament', '--all', '--output', file('src/generated/resources/').getAbsolutePath(), '--existing', file('src/main/resources/').getAbsolutePath()
     }
 }
 
