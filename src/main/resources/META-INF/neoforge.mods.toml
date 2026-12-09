@@ -19,27 +19,27 @@ All your favourite blocks from Twilight Forest now in all arrays of decorative b
 [[dependencies.doiamornament]] #optional
     modId="neoforge" #mandatory
     type="required" #mandatory
-    versionRange="[21.0.161,)" #mandatory
+    versionRange="[26.1.2,)" #mandatory
     ordering="NONE"
     side="BOTH"
 # Here's another dependency
 [[dependencies.doiamornament]]
     modId="minecraft"
     type="required"
-    versionRange="[1.21,)"
+    versionRange="[26.1.2,)"
     ordering="NONE"
     side="BOTH"
 # Twilight Forest
 [[dependencies.doiamornament]]
     modId="twilightforest"
     type="required"
-    versionRange="[4.6.2780,)"
+    versionRange="[4.9.3960,)"
     ordering="NONE"
     side="BOTH"
 # Ornamental
 [[dependencies.doiamornament]]
     modId="ornamental"
     type="required"
-    versionRange="[1.21-4.15.117,)"
+    versionRange="[26.1-4.17.138,)"
     ordering="NONE"
     side="BOTH"
