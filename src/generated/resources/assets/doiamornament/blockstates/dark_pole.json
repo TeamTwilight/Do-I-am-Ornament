@@ -190,7 +190,7 @@
     },
     {
       "apply": {
-        "model": "twilightforest:block/wood/planks/darkwood/dark_planks"
+        "model": "twilightforest:block/dark_planks"
       },
       "when": {
         "bottom_left": "true",

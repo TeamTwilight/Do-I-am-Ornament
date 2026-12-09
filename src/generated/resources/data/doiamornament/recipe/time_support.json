@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shapeless",
   "category": "building",
   "ingredients": [
-    {
-      "item": "doiamornament:time_pole"
-    },
-    {
-      "item": "doiamornament:time_beam"
-    }
+    "doiamornament:time_pole",
+    "doiamornament:time_beam"
   ],
   "result": {
     "count": 2,

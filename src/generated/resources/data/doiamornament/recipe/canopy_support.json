@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shapeless",
   "category": "building",
   "ingredients": [
-    {
-      "item": "doiamornament:canopy_pole"
-    },
-    {
-      "item": "doiamornament:canopy_beam"
-    }
+    "doiamornament:canopy_pole",
+    "doiamornament:canopy_beam"
   ],
   "result": {
     "count": 2,

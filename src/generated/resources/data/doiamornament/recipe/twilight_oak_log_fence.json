@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "#": {
-      "item": "twilightforest:twilight_oak_log"
-    },
-    "/": {
-      "item": "doiamornament:twilight_oak_log_slab"
-    }
+    "#": "twilightforest:twilight_oak_log",
+    "/": "doiamornament:twilight_oak_log_slab"
   },
   "pattern": [
     "#/#",

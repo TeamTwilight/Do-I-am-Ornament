@@ -1,8 +1,0 @@
-{
-  "parent": "ornamental:block/util/saddle_door_inventory",
-  "textures": {
-    "bottom": "twilightforest:block/wood/trapdoor/sort_trapdoor",
-    "side": "twilightforest:block/wood/trapdoor/sort_trapdoor",
-    "top": "twilightforest:block/wood/trapdoor/sort_trapdoor"
-  }
-}

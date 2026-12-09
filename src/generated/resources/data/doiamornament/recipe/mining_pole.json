@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "#": {
-      "item": "twilightforest:mining_slab"
-    }
+    "#": "twilightforest:mining_slab"
   },
   "pattern": [
     "#",

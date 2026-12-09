@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "#": {
-      "item": "twilightforest:time_log"
-    },
-    "/": {
-      "item": "doiamornament:time_log_slab"
-    }
+    "#": "twilightforest:time_log",
+    "/": "doiamornament:time_log_slab"
   },
   "pattern": [
     "#/#",

@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "#": {
-      "item": "twilightforest:ironwood_block"
-    },
-    "/": {
-      "item": "twilightforest:ironwood_ingot"
-    }
+    "#": "twilightforest:ironwood_block",
+    "/": "twilightforest:ironwood_ingot"
   },
   "pattern": [
     "#/#",

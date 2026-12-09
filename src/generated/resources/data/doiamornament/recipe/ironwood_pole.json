@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "#": {
-      "item": "doiamornament:ironwood_slab"
-    }
+    "#": "doiamornament:ironwood_slab"
   },
   "pattern": [
     "#",

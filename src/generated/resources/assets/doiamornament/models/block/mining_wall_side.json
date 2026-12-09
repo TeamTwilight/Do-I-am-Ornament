@@ -1,8 +1,8 @@
 {
   "parent": "ornamental:block/util/wall_side",
   "textures": {
-    "bottom": "twilightforest:block/wood/planks_mine_0",
-    "side": "twilightforest:block/wood/planks_mine_0",
-    "top": "twilightforest:block/wood/planks_mine_0"
+    "bottom": "twilightforest:block/mining_planks",
+    "side": "twilightforest:block/mining_planks",
+    "top": "twilightforest:block/mining_planks"
   }
 }

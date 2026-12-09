@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "redstone",
   "key": {
-    "#": {
-      "item": "doiamornament:mining_log_trapdoor"
-    }
+    "#": "doiamornament:mining_log_trapdoor"
   },
   "pattern": [
     "#",

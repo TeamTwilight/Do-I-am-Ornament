@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shapeless",
   "category": "building",
   "ingredients": [
-    {
-      "item": "doiamornament:ironwood_pole"
-    },
-    {
-      "item": "doiamornament:ironwood_beam"
-    }
+    "doiamornament:ironwood_pole",
+    "doiamornament:ironwood_beam"
   ],
   "result": {
     "count": 2,

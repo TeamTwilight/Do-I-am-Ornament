@@ -430,7 +430,7 @@
     },
     {
       "apply": {
-        "model": "twilightforest:block/wood/planks/sort/sorting_planks"
+        "model": "twilightforest:block/sorting_planks"
       },
       "when": {
         "bottom_left": "true",

@@ -1,0 +1,190 @@
+{
+  "parent": "minecraft:block/block",
+  "elements": [
+    {
+      "faces": {
+        "down": {
+          "neoforge_data": {
+            "light_emission": 4
+          },
+          "texture": "#all"
+        },
+        "north": {
+          "neoforge_data": {
+            "light_emission": 4
+          },
+          "texture": "#all"
+        },
+        "south": {
+          "neoforge_data": {
+            "light_emission": 4
+          },
+          "texture": "#all"
+        },
+        "up": {
+          "neoforge_data": {
+            "light_emission": 4
+          },
+          "texture": "#all"
+        },
+        "west": {
+          "cullface": "west",
+          "neoforge_data": {
+            "light_emission": 4
+          },
+          "texture": "#all"
+        }
+      },
+      "from": [
+        0,
+        12,
+        7
+      ],
+      "to": [
+        9,
+        15,
+        9
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "neoforge_data": {
+            "light_emission": 7
+          },
+          "texture": "#overlay"
+        },
+        "north": {
+          "neoforge_data": {
+            "light_emission": 7
+          },
+          "texture": "#overlay"
+        },
+        "south": {
+          "neoforge_data": {
+            "light_emission": 7
+          },
+          "texture": "#overlay"
+        },
+        "up": {
+          "neoforge_data": {
+            "light_emission": 7
+          },
+          "texture": "#overlay"
+        },
+        "west": {
+          "cullface": "west",
+          "neoforge_data": {
+            "light_emission": 7
+          },
+          "texture": "#overlay"
+        }
+      },
+      "from": [
+        0,
+        12,
+        7
+      ],
+      "to": [
+        9,
+        15,
+        9
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "neoforge_data": {
+            "light_emission": 4
+          },
+          "texture": "#all"
+        },
+        "north": {
+          "neoforge_data": {
+            "light_emission": 4
+          },
+          "texture": "#all"
+        },
+        "south": {
+          "neoforge_data": {
+            "light_emission": 4
+          },
+          "texture": "#all"
+        },
+        "up": {
+          "neoforge_data": {
+            "light_emission": 4
+          },
+          "texture": "#all"
+        },
+        "west": {
+          "cullface": "west",
+          "neoforge_data": {
+            "light_emission": 4
+          },
+          "texture": "#all"
+        }
+      },
+      "from": [
+        0,
+        6,
+        7
+      ],
+      "to": [
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "neoforge_data": {
+            "light_emission": 7
+          },
+          "texture": "#overlay"
+        },
+        "north": {
+          "neoforge_data": {
+            "light_emission": 7
+          },
+          "texture": "#overlay"
+        },
+        "south": {
+          "neoforge_data": {
+            "light_emission": 7
+          },
+          "texture": "#overlay"
+        },
+        "up": {
+          "neoforge_data": {
+            "light_emission": 7
+          },
+          "texture": "#overlay"
+        },
+        "west": {
+          "cullface": "west",
+          "neoforge_data": {
+            "light_emission": 7
+          },
+          "texture": "#overlay"
+        }
+      },
+      "from": [
+        0,
+        6,
+        7
+      ],
+      "to": [
+        9,
+        9,
+        9
+      ]
+    }
+  ],
+  "textures": {
+    "all": "twilightforest:block/carminite_block",
+    "overlay": "twilightforest:block/carminite_block_overlay",
+    "particle": "twilightforest:block/carminite_block"
+  }
+}

@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shapeless",
   "category": "redstone",
   "ingredients": [
-    {
-      "item": "twilightforest:time_door"
-    }
+    "twilightforest:time_door"
   ],
   "result": {
     "count": 2,

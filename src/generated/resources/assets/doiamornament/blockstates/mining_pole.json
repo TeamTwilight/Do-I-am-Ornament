@@ -190,7 +190,7 @@
     },
     {
       "apply": {
-        "model": "twilightforest:block/wood/planks/mine/mining_planks"
+        "model": "twilightforest:block/mining_planks"
       },
       "when": {
         "bottom_left": "true",

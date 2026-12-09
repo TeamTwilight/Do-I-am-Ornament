@@ -2,19 +2,14 @@
   "type": "minecraft:crafting_shaped",
   "category": "redstone",
   "key": {
-    "#": {
-      "item": "twilightforest:twilight_oak_log"
-    },
-    "/": {
-      "item": "doiamornament:twilight_oak_log_slab"
-    }
+    "#": "twilightforest:twilight_oak_log",
+    "/": "doiamornament:twilight_oak_log_slab"
   },
   "pattern": [
     "/#/",
     "/#/"
   ],
   "result": {
-    "count": 1,
     "id": "doiamornament:twilight_oak_log_fence_gate"
   }
 }

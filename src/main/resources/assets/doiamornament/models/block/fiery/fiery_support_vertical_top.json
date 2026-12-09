@@ -12,22 +12,22 @@
       "to": [ 7, 9, 7 ],
       "shade": false,
       "faces":{
-        "down":  { "texture": "#all", "neoforge_data": { "block_light": 15, "sky_light": 15 }, "cullface": "down" },
-        "north": { "texture": "#all", "neoforge_data": { "block_light": 15, "sky_light": 15 },   "cullface": "north" },
-        "south": { "texture": "#all", "neoforge_data": { "block_light": 15, "sky_light": 15 } },
-        "west":  { "texture": "#all", "neoforge_data": { "block_light": 15, "sky_light": 15 },   "cullface": "west" },
-        "east":  { "texture": "#all", "neoforge_data": { "block_light": 15, "sky_light": 15 } }
+        "down":  { "texture": "#all", "neoforge_data": { "light_emission": 15 }, "cullface": "down" },
+        "north": { "texture": "#all", "neoforge_data": { "light_emission": 15 },   "cullface": "north" },
+        "south": { "texture": "#all", "neoforge_data": { "light_emission": 15 } },
+        "west":  { "texture": "#all", "neoforge_data": { "light_emission": 15 },   "cullface": "west" },
+        "east":  { "texture": "#all", "neoforge_data": { "light_emission": 15 } }
       }
     }, {
       "from": [ 8, 8, 8 ],
       "to": [ 0.01, 0.01, 0.01 ],
       "shade": false,
       "faces":{
-        "up":    { "texture": "#over", "neoforge_data": { "block_light": 15, "sky_light": 15 }, "cullface": "up" },
-        "north": { "texture": "#over", "neoforge_data": { "block_light": 15, "sky_light": 15 },   "cullface": "north" },
-        "south": { "texture": "#over", "neoforge_data": { "block_light": 15, "sky_light": 15 } },
-        "west":  { "texture": "#over", "neoforge_data": { "block_light": 15, "sky_light": 15 },   "cullface": "west" },
-        "east":  { "texture": "#over", "neoforge_data": { "block_light": 15, "sky_light": 15 } }
+        "up":    { "texture": "#over", "neoforge_data": { "light_emission": 15 }, "cullface": "up" },
+        "north": { "texture": "#over", "neoforge_data": { "light_emission": 15 },   "cullface": "north" },
+        "south": { "texture": "#over", "neoforge_data": { "light_emission": 15 } },
+        "west":  { "texture": "#over", "neoforge_data": { "light_emission": 15 },   "cullface": "west" },
+        "east":  { "texture": "#over", "neoforge_data": { "light_emission": 15 } }
       }
     }
   ]

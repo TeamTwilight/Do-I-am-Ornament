@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "redstone",
   "key": {
-    "#": {
-      "item": "twilightforest:twilight_oak_trapdoor"
-    }
+    "#": "twilightforest:twilight_oak_trapdoor"
   },
   "pattern": [
     "#",

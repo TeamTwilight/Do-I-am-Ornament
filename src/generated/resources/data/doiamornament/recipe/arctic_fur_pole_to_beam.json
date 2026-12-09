@@ -2,12 +2,9 @@
   "type": "minecraft:crafting_shapeless",
   "category": "building",
   "ingredients": [
-    {
-      "item": "doiamornament:arctic_fur_pole"
-    }
+    "doiamornament:arctic_fur_pole"
   ],
   "result": {
-    "count": 1,
     "id": "doiamornament:arctic_fur_beam"
   }
 }

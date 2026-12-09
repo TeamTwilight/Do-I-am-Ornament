@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shapeless",
   "category": "building",
   "ingredients": [
-    {
-      "item": "doiamornament:fiery_pole"
-    },
-    {
-      "item": "doiamornament:fiery_beam"
-    }
+    "doiamornament:fiery_pole",
+    "doiamornament:fiery_beam"
   ],
   "result": {
     "count": 2,

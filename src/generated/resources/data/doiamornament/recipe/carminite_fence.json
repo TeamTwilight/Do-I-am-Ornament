@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "#": {
-      "item": "twilightforest:carminite_block"
-    },
-    "/": {
-      "item": "twilightforest:carminite"
-    }
+    "#": "twilightforest:carminite_block",
+    "/": "twilightforest:carminite"
   },
   "pattern": [
     "#/#",

@@ -2,16 +2,13 @@
   "type": "minecraft:crafting_shaped",
   "category": "redstone",
   "key": {
-    "#": {
-      "item": "twilightforest:arctic_fur"
-    }
+    "#": "twilightforest:arctic_fur"
   },
   "pattern": [
     "##",
     "##"
   ],
   "result": {
-    "count": 1,
     "id": "doiamornament:arctic_fur_trapdoor"
   }
 }

@@ -2,12 +2,9 @@
   "type": "minecraft:crafting_shapeless",
   "category": "building",
   "ingredients": [
-    {
-      "item": "doiamornament:carminite_beam"
-    }
+    "doiamornament:carminite_beam"
   ],
   "result": {
-    "count": 1,
     "id": "doiamornament:carminite_pole"
   }
 }

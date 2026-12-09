@@ -2,16 +2,13 @@
   "type": "minecraft:crafting_shaped",
   "category": "redstone",
   "key": {
-    "#": {
-      "item": "doiamornament:time_log_slab"
-    }
+    "#": "doiamornament:time_log_slab"
   },
   "pattern": [
     "##",
     "##"
   ],
   "result": {
-    "count": 1,
     "id": "doiamornament:time_log_trapdoor"
   }
 }

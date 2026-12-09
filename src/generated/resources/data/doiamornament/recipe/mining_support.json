@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shapeless",
   "category": "building",
   "ingredients": [
-    {
-      "item": "doiamornament:mining_pole"
-    },
-    {
-      "item": "doiamornament:mining_beam"
-    }
+    "doiamornament:mining_pole",
+    "doiamornament:mining_beam"
   ],
   "result": {
     "count": 2,

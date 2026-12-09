@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "#": {
-      "item": "twilightforest:twilight_oak_planks"
-    }
+    "#": "twilightforest:twilight_oak_planks"
   },
   "pattern": [
     "###",

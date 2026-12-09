@@ -2,12 +2,9 @@
   "type": "minecraft:crafting_shapeless",
   "category": "building",
   "ingredients": [
-    {
-      "item": "doiamornament:sorting_pole"
-    }
+    "doiamornament:sorting_pole"
   ],
   "result": {
-    "count": 1,
     "id": "doiamornament:sorting_beam"
   }
 }

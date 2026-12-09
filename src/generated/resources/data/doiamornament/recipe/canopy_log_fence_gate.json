@@ -2,19 +2,14 @@
   "type": "minecraft:crafting_shaped",
   "category": "redstone",
   "key": {
-    "#": {
-      "item": "twilightforest:canopy_log"
-    },
-    "/": {
-      "item": "doiamornament:canopy_log_slab"
-    }
+    "#": "twilightforest:canopy_log",
+    "/": "doiamornament:canopy_log_slab"
   },
   "pattern": [
     "/#/",
     "/#/"
   ],
   "result": {
-    "count": 1,
     "id": "doiamornament:canopy_log_fence_gate"
   }
 }

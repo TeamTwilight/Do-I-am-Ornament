@@ -25,21 +25,16 @@ public class DoIAmOrnamentMod {
         ModBlocks.ITEMS.register(bus);
     }
 
-    private void gatherData(GatherDataEvent event) {
+    private void gatherData(GatherDataEvent.Client event) {
         DataGenerator generator = event.getGenerator();
         PackOutput output = generator.getPackOutput();
         CompletableFuture<HolderLookup.Provider> provider = event.getLookupProvider();
-        BlockTagsProvider blocktags = new BlockTagGenerator(output, provider, event.getExistingFileHelper());
+        BlockTagsProvider blocktags = new BlockTagGenerator(output, provider);
 
-    	if (event.includeClient()) {
-    		generator.addProvider(true, new BlockStateGenerator(output, event.getExistingFileHelper()));
-            generator.addProvider(true, new ItemModelGenerator(output, event.getExistingFileHelper()));
-		}
-        if (event.includeServer()) {
-            generator.addProvider(true, new RecipeGenerator(output, provider));
-            generator.addProvider(true, blocktags);
-            generator.addProvider(true, new ItemTagGenerator(output, provider, blocktags, event.getExistingFileHelper()));
-            generator.addProvider(true, new LootTableGenerator(output, provider));
-        }
-	}
+        generator.addProvider(true, new ModelGenerator(output));
+        generator.addProvider(true, new RecipeGenerator.Runner(output, provider));
+        generator.addProvider(true, blocktags);
+        generator.addProvider(true, new ItemTagGenerator(output, provider, blocktags));
+        generator.addProvider(true, new LootTableGenerator(output, provider));
+    }
 }

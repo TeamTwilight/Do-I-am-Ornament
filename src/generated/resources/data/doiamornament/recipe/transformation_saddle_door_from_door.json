@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shapeless",
   "category": "redstone",
   "ingredients": [
-    {
-      "item": "twilightforest:transformation_door"
-    }
+    "twilightforest:transformation_door"
   ],
   "result": {
     "count": 2,

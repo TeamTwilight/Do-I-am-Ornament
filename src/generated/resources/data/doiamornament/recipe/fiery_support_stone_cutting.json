@@ -1,10 +1,7 @@
 {
   "type": "minecraft:stonecutting",
-  "ingredient": {
-    "item": "twilightforest:fiery_block"
-  },
+  "ingredient": "twilightforest:fiery_block",
   "result": {
-    "count": 1,
     "id": "doiamornament:fiery_support"
   }
 }

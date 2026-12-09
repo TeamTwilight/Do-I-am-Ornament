@@ -2,10 +2,15 @@ package com.androsa.doiamornament.data;
 
 import com.androsa.doiamornament.DoIAmOrnamentMod;
 import com.androsa.doiamornament.ModBlocks;
+import com.androsa.ornamental.data.OrnamentalRecipes;
 import com.androsa.ornamental.data.provider.OrnamentalRecipeProvider;
+import net.minecraft.core.HolderGetter;
 import net.minecraft.core.HolderLookup;
+import net.minecraft.core.registries.Registries;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.recipes.RecipeOutput;
+import net.minecraft.data.recipes.RecipeProvider;
+import net.minecraft.world.item.Item;
 import twilightforest.init.TFBlocks;
 import twilightforest.init.TFItems;
 
@@ -13,13 +18,15 @@ import java.util.concurrent.CompletableFuture;
 
 public class RecipeGenerator extends OrnamentalRecipeProvider {
 
-    public RecipeGenerator(PackOutput output, CompletableFuture<HolderLookup.Provider> provider) {
-        super(output, provider, DoIAmOrnamentMod.MODID);
+    public RecipeGenerator(HolderLookup.Provider provider, RecipeOutput output) {
+        super(provider, output, DoIAmOrnamentMod.MODID);
     }
 
     @Override
-    protected void buildRecipes(RecipeOutput consumer) {
-        autoRecipe(consumer, new AutoRecipeManager.Builder(TFBlocks.IRONWOOD_BLOCK.get(), TFItems.IRONWOOD_INGOT.get(), true)
+    protected void buildRecipes() {
+        HolderGetter<Item> registry = this.registries.lookupOrThrow(Registries.ITEM);
+
+        autoRecipe(registry, new AutoRecipeManager.Builder(TFBlocks.IRONWOOD_BLOCK.get(), TFItems.IRONWOOD_INGOT.get(), true)
                 .stairs(add(ModBlocks.ironwood_stairs, false))
                 .slab(add(ModBlocks.ironwood_slab, false))
                 .fence(add(ModBlocks.ironwood_fence, false))
@@ -32,7 +39,7 @@ public class RecipeGenerator extends OrnamentalRecipeProvider {
                 .saddledoor(add(ModBlocks.ironwood_saddle_door, false))
                 .support(add(ModBlocks.ironwood_support, false))
                 .build());
-        autoRecipe(consumer, new AutoRecipeManager.Builder(TFBlocks.FIERY_BLOCK.get(), TFItems.FIERY_INGOT.get(), true)
+        autoRecipe(registry, new AutoRecipeManager.Builder(TFBlocks.FIERY_BLOCK.get(), TFItems.FIERY_INGOT.get(), true)
                 .stairs(add(ModBlocks.fiery_stairs, false))
                 .slab(add(ModBlocks.fiery_slab, false))
                 .fence(add(ModBlocks.fiery_fence, false))
@@ -45,7 +52,7 @@ public class RecipeGenerator extends OrnamentalRecipeProvider {
                 .saddledoor(add(ModBlocks.fiery_saddle_door, false))
                 .support(add(ModBlocks.fiery_support, false))
                 .build());
-        autoRecipe(consumer, new AutoRecipeManager.Builder(TFBlocks.STEELEAF_BLOCK.get(), TFItems.STEELEAF_INGOT.get(), false)
+        autoRecipe(registry, new AutoRecipeManager.Builder(TFBlocks.STEELEAF_BLOCK.get(), TFItems.STEELEAF_INGOT.get(), false)
                 .stairs(add(ModBlocks.steeleaf_stairs, false))
                 .slab(add(ModBlocks.steeleaf_slab, false))
                 .fence(add(ModBlocks.steeleaf_fence, false))
@@ -58,7 +65,7 @@ public class RecipeGenerator extends OrnamentalRecipeProvider {
                 .saddledoor(add(ModBlocks.steeleaf_saddle_door, false))
                 .support(add(ModBlocks.steeleaf_support, false))
                 .build());
-        autoRecipe(consumer, new AutoRecipeManager.Builder(TFBlocks.ARCTIC_FUR_BLOCK.get(), TFItems.ARCTIC_FUR.get(), false)
+        autoRecipe(registry, new AutoRecipeManager.Builder(TFBlocks.ARCTIC_FUR_BLOCK.get(), TFItems.ARCTIC_FUR.get(), false)
                 .stairs(add(ModBlocks.arctic_fur_stairs, false))
                 .slab(add(ModBlocks.arctic_fur_slab, false))
                 .fence(add(ModBlocks.arctic_fur_fence, false))
@@ -71,7 +78,7 @@ public class RecipeGenerator extends OrnamentalRecipeProvider {
                 .saddledoor(add(ModBlocks.arctic_fur_saddle_door, false))
                 .support(add(ModBlocks.arctic_fur_support, false))
                 .build());
-        autoRecipe(consumer, new AutoRecipeManager.Builder(TFBlocks.CARMINITE_BLOCK.get(), TFItems.CARMINITE.get(), false)
+        autoRecipe(registry, new AutoRecipeManager.Builder(TFBlocks.CARMINITE_BLOCK.get(), TFItems.CARMINITE.get(), false)
                 .stairs(add(ModBlocks.carminite_stairs, false))
                 .slab(add(ModBlocks.carminite_slab, false))
                 .fence(add(ModBlocks.carminite_fence, false))
@@ -84,7 +91,7 @@ public class RecipeGenerator extends OrnamentalRecipeProvider {
                 .saddledoor(add(ModBlocks.carminite_saddle_door, false))
                 .support(add(ModBlocks.carminite_support, false))
                 .build());
-        autoRecipe(consumer, new AutoRecipeManager.Builder(TFBlocks.TWILIGHT_OAK_LOG.get(), ModBlocks.twilight_oak_log_slab.get(), false)
+        autoRecipe(registry, new AutoRecipeManager.Builder(TFBlocks.TWILIGHT_OAK_LOG.get(), ModBlocks.twilight_oak_log_slab.get(), false)
                 .stairs(add(ModBlocks.twilight_oak_log_stairs, false))
                 .slab(add(ModBlocks.twilight_oak_log_slab, false))
                 .fence(add(ModBlocks.twilight_oak_log_fence, false))
@@ -97,7 +104,7 @@ public class RecipeGenerator extends OrnamentalRecipeProvider {
                 .saddledoor(add(ModBlocks.twilight_oak_log_saddle_door, false))
                 .support(add(ModBlocks.twilight_oak_log_support, false))
                 .build());
-        autoRecipe(consumer, new AutoRecipeManager.Builder(TFBlocks.CANOPY_LOG.get(), ModBlocks.canopy_log_slab.get(), false)
+        autoRecipe(registry, new AutoRecipeManager.Builder(TFBlocks.CANOPY_LOG.get(), ModBlocks.canopy_log_slab.get(), false)
                 .stairs(add(ModBlocks.canopy_log_stairs, false))
                 .slab(add(ModBlocks.canopy_log_slab, false))
                 .fence(add(ModBlocks.canopy_log_fence, false))
@@ -110,7 +117,7 @@ public class RecipeGenerator extends OrnamentalRecipeProvider {
                 .saddledoor(add(ModBlocks.canopy_log_saddle_door, false))
                 .support(add(ModBlocks.canopy_log_support, false))
                 .build());
-        autoRecipe(consumer, new AutoRecipeManager.Builder(TFBlocks.MANGROVE_LOG.get(), ModBlocks.mangrove_log_slab.get(), false)
+        autoRecipe(registry, new AutoRecipeManager.Builder(TFBlocks.MANGROVE_LOG.get(), ModBlocks.mangrove_log_slab.get(), false)
                 .stairs(add(ModBlocks.mangrove_log_stairs, false))
                 .slab(add(ModBlocks.mangrove_log_slab, false))
                 .fence(add(ModBlocks.mangrove_log_fence, false))
@@ -123,7 +130,7 @@ public class RecipeGenerator extends OrnamentalRecipeProvider {
                 .saddledoor(add(ModBlocks.mangrove_log_saddle_door, false))
                 .support(add(ModBlocks.mangrove_log_support, false))
                 .build());
-        autoRecipe(consumer, new AutoRecipeManager.Builder(TFBlocks.DARK_LOG.get(), ModBlocks.dark_oak_log_slab.get(), false)
+        autoRecipe(registry, new AutoRecipeManager.Builder(TFBlocks.DARK_LOG.get(), ModBlocks.dark_oak_log_slab.get(), false)
                 .stairs(add(ModBlocks.dark_oak_log_stairs, false))
                 .slab(add(ModBlocks.dark_oak_log_slab, false))
                 .fence(add(ModBlocks.dark_oak_log_fence, false))
@@ -136,7 +143,7 @@ public class RecipeGenerator extends OrnamentalRecipeProvider {
                 .saddledoor(add(ModBlocks.dark_oak_log_saddle_door, false))
                 .support(add(ModBlocks.dark_oak_log_support, false))
                 .build());
-        autoRecipe(consumer, new AutoRecipeManager.Builder(TFBlocks.TIME_LOG.get(), ModBlocks.time_log_slab.get(), false)
+        autoRecipe(registry, new AutoRecipeManager.Builder(TFBlocks.TIME_LOG.get(), ModBlocks.time_log_slab.get(), false)
                 .stairs(add(ModBlocks.time_log_stairs, false))
                 .slab(add(ModBlocks.time_log_slab, false))
                 .fence(add(ModBlocks.time_log_fence, false))
@@ -149,7 +156,7 @@ public class RecipeGenerator extends OrnamentalRecipeProvider {
                 .saddledoor(add(ModBlocks.time_log_saddle_door, false))
                 .support(add(ModBlocks.time_log_support, false))
                 .build());
-        autoRecipe(consumer, new AutoRecipeManager.Builder(TFBlocks.TRANSFORMATION_LOG.get(), ModBlocks.transformation_log_slab.get(), false)
+        autoRecipe(registry, new AutoRecipeManager.Builder(TFBlocks.TRANSFORMATION_LOG.get(), ModBlocks.transformation_log_slab.get(), false)
                 .stairs(add(ModBlocks.transformation_log_stairs, false))
                 .slab(add(ModBlocks.transformation_log_slab, false))
                 .fence(add(ModBlocks.transformation_log_fence, false))
@@ -162,7 +169,7 @@ public class RecipeGenerator extends OrnamentalRecipeProvider {
                 .saddledoor(add(ModBlocks.transformation_log_saddle_door, false))
                 .support(add(ModBlocks.transformation_log_support, false))
                 .build());
-        autoRecipe(consumer, new AutoRecipeManager.Builder(TFBlocks.MINING_LOG.get(), ModBlocks.mining_log_slab.get(), false)
+        autoRecipe(registry, new AutoRecipeManager.Builder(TFBlocks.MINING_LOG.get(), ModBlocks.mining_log_slab.get(), false)
                 .stairs(add(ModBlocks.mining_log_stairs, false))
                 .slab(add(ModBlocks.mining_log_slab, false))
                 .fence(add(ModBlocks.mining_log_fence, false))
@@ -175,7 +182,7 @@ public class RecipeGenerator extends OrnamentalRecipeProvider {
                 .saddledoor(add(ModBlocks.mining_log_saddle_door, false))
                 .support(add(ModBlocks.mining_log_support, false))
                 .build());
-        autoRecipe(consumer, new AutoRecipeManager.Builder(TFBlocks.SORTING_LOG.get(), ModBlocks.sorting_log_slab.get(), false)
+        autoRecipe(registry, new AutoRecipeManager.Builder(TFBlocks.SORTING_LOG.get(), ModBlocks.sorting_log_slab.get(), false)
                 .stairs(add(ModBlocks.sorting_log_stairs, false))
                 .slab(add(ModBlocks.sorting_log_slab, false))
                 .fence(add(ModBlocks.sorting_log_fence, false))
@@ -188,7 +195,7 @@ public class RecipeGenerator extends OrnamentalRecipeProvider {
                 .saddledoor(add(ModBlocks.sorting_log_saddle_door, false))
                 .support(add(ModBlocks.sorting_log_support, false))
                 .build());
-        autoRecipe(consumer, new AutoRecipeManager.Builder(TFBlocks.TWILIGHT_OAK_PLANKS.get(), TFBlocks.TWILIGHT_OAK_SLAB.get(), false)
+        autoRecipe(registry, new AutoRecipeManager.Builder(TFBlocks.TWILIGHT_OAK_PLANKS.get(), TFBlocks.TWILIGHT_OAK_SLAB.get(), false)
                 .slab(add(TFBlocks.TWILIGHT_OAK_SLAB, false))
                 .trapdoor(add(TFBlocks.TWILIGHT_OAK_TRAPDOOR, false), false)
                 .door(add(TFBlocks.TWILIGHT_OAK_DOOR, false))
@@ -198,7 +205,7 @@ public class RecipeGenerator extends OrnamentalRecipeProvider {
                 .saddledoor(add(ModBlocks.twilight_oak_plank_saddle_door, false))
                 .support(add(ModBlocks.twilight_oak_plank_support, false))
                 .build());
-        autoRecipe(consumer, new AutoRecipeManager.Builder(TFBlocks.CANOPY_PLANKS.get(), TFBlocks.CANOPY_SLAB.get(), false)
+        autoRecipe(registry, new AutoRecipeManager.Builder(TFBlocks.CANOPY_PLANKS.get(), TFBlocks.CANOPY_SLAB.get(), false)
                 .slab(add(TFBlocks.CANOPY_SLAB, false))
                 .trapdoor(add(TFBlocks.CANOPY_TRAPDOOR, false), false)
                 .door(add(TFBlocks.CANOPY_DOOR, false))
@@ -208,7 +215,7 @@ public class RecipeGenerator extends OrnamentalRecipeProvider {
                 .saddledoor(add(ModBlocks.canopy_plank_saddle_door, false))
                 .support(add(ModBlocks.canopy_plank_support, false))
                 .build());
-        autoRecipe(consumer, new AutoRecipeManager.Builder(TFBlocks.MANGROVE_PLANKS.get(), TFBlocks.MANGROVE_SLAB.get(), false)
+        autoRecipe(registry, new AutoRecipeManager.Builder(TFBlocks.MANGROVE_PLANKS.get(), TFBlocks.MANGROVE_SLAB.get(), false)
                 .slab(add(TFBlocks.MANGROVE_SLAB, false))
                 .trapdoor(add(TFBlocks.MANGROVE_TRAPDOOR, false), false)
                 .door(add(TFBlocks.MANGROVE_DOOR, false))
@@ -218,7 +225,7 @@ public class RecipeGenerator extends OrnamentalRecipeProvider {
                 .saddledoor(add(ModBlocks.mangrove_plank_saddle_door, false))
                 .support(add(ModBlocks.mangrove_plank_support, false))
                 .build());
-        autoRecipe(consumer, new AutoRecipeManager.Builder(TFBlocks.DARK_PLANKS.get(), TFBlocks.DARK_SLAB.get(), false)
+        autoRecipe(registry, new AutoRecipeManager.Builder(TFBlocks.DARK_PLANKS.get(), TFBlocks.DARK_SLAB.get(), false)
                 .slab(add(TFBlocks.DARK_SLAB, false))
                 .trapdoor(add(TFBlocks.DARK_TRAPDOOR, false), false)
                 .door(add(TFBlocks.DARK_DOOR, false))
@@ -228,7 +235,7 @@ public class RecipeGenerator extends OrnamentalRecipeProvider {
                 .saddledoor(add(ModBlocks.dark_oak_plank_saddle_door, false))
                 .support(add(ModBlocks.dark_oak_plank_support, false))
                 .build());
-        autoRecipe(consumer, new AutoRecipeManager.Builder(TFBlocks.TIME_PLANKS.get(), TFBlocks.TIME_SLAB.get(), false)
+        autoRecipe(registry, new AutoRecipeManager.Builder(TFBlocks.TIME_PLANKS.get(), TFBlocks.TIME_SLAB.get(), false)
                 .slab(add(TFBlocks.TIME_SLAB, false))
                 .trapdoor(add(TFBlocks.TIME_TRAPDOOR, false), false)
                 .door(add(TFBlocks.TIME_DOOR, false))
@@ -238,7 +245,7 @@ public class RecipeGenerator extends OrnamentalRecipeProvider {
                 .saddledoor(add(ModBlocks.time_plank_saddle_door, false))
                 .support(add(ModBlocks.time_plank_support, false))
                 .build());
-        autoRecipe(consumer, new AutoRecipeManager.Builder(TFBlocks.TRANSFORMATION_PLANKS.get(), TFBlocks.TRANSFORMATION_SLAB.get(), false)
+        autoRecipe(registry, new AutoRecipeManager.Builder(TFBlocks.TRANSFORMATION_PLANKS.get(), TFBlocks.TRANSFORMATION_SLAB.get(), false)
                 .slab(add(TFBlocks.TRANSFORMATION_SLAB, false))
                 .trapdoor(add(TFBlocks.TRANSFORMATION_TRAPDOOR, false), false)
                 .door(add(TFBlocks.TRANSFORMATION_DOOR, false))
@@ -248,7 +255,7 @@ public class RecipeGenerator extends OrnamentalRecipeProvider {
                 .saddledoor(add(ModBlocks.transformation_plank_saddle_door, false))
                 .support(add(ModBlocks.transformation_plank_support, false))
                 .build());
-        autoRecipe(consumer, new AutoRecipeManager.Builder(TFBlocks.MINING_PLANKS.get(), TFBlocks.MINING_SLAB.get(), false)
+        autoRecipe(registry, new AutoRecipeManager.Builder(TFBlocks.MINING_PLANKS.get(), TFBlocks.MINING_SLAB.get(), false)
                 .slab(add(TFBlocks.MINING_SLAB, false))
                 .trapdoor(add(TFBlocks.MINING_TRAPDOOR, false), false)
                 .door(add(TFBlocks.MINING_DOOR, false))
@@ -258,7 +265,7 @@ public class RecipeGenerator extends OrnamentalRecipeProvider {
                 .saddledoor(add(ModBlocks.mining_plank_saddle_door, false))
                 .support(add(ModBlocks.mining_plank_support, false))
                 .build());
-        autoRecipe(consumer, new AutoRecipeManager.Builder(TFBlocks.SORTING_PLANKS.get(), TFBlocks.SORTING_SLAB.get(), false)
+        autoRecipe(registry, new AutoRecipeManager.Builder(TFBlocks.SORTING_PLANKS.get(), TFBlocks.SORTING_SLAB.get(), false)
                 .slab(add(TFBlocks.SORTING_SLAB, false))
                 .trapdoor(add(TFBlocks.SORTING_TRAPDOOR, false), false)
                 .door(add(TFBlocks.SORTING_DOOR, false))
@@ -268,5 +275,21 @@ public class RecipeGenerator extends OrnamentalRecipeProvider {
                 .saddledoor(add(ModBlocks.sorting_plank_saddle_door, false))
                 .support(add(ModBlocks.sorting_plank_support, false))
                 .build());
+    }
+
+    public static class Runner extends RecipeProvider.Runner {
+        public Runner(PackOutput output, CompletableFuture<HolderLookup.Provider> provider) {
+            super(output, provider);
+        }
+
+        @Override
+        protected RecipeProvider createRecipeProvider(HolderLookup.Provider provider, RecipeOutput output) {
+            return new RecipeGenerator(provider, output);
+        }
+
+        @Override
+        public String getName() {
+            return "Do I am Ornament Recipes";
+        }
     }
 }

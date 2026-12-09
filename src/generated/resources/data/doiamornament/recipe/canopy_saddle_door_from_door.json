@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shapeless",
   "category": "redstone",
   "ingredients": [
-    {
-      "item": "twilightforest:canopy_door"
-    }
+    "twilightforest:canopy_door"
   ],
   "result": {
     "count": 2,

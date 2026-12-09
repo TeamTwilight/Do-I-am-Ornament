@@ -190,7 +190,7 @@
     },
     {
       "apply": {
-        "model": "twilightforest:block/wood/planks/trans/transformation_planks"
+        "model": "twilightforest:block/transformation_planks"
       },
       "when": {
         "bottom_left": "true",

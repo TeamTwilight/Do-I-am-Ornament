@@ -1,78 +1,8 @@
 {
-  "elements": [
-    {
-      "faces": {
-        "down": {
-          "cullface": "down",
-          "texture": "#all"
-        },
-        "east": {
-          "texture": "#all"
-        },
-        "north": {
-          "texture": "#all"
-        },
-        "south": {
-          "texture": "#all"
-        },
-        "up": {
-          "cullface": "up",
-          "texture": "#all"
-        },
-        "west": {
-          "texture": "#all"
-        }
-      },
-      "from": [
-        4,
-        0,
-        4
-      ],
-      "to": [
-        12,
-        16,
-        12
-      ]
-    },
-    {
-      "faces": {
-        "down": {
-          "cullface": "down",
-          "texture": "#over"
-        },
-        "east": {
-          "texture": "#over"
-        },
-        "north": {
-          "texture": "#over"
-        },
-        "south": {
-          "texture": "#over"
-        },
-        "up": {
-          "cullface": "up",
-          "texture": "#over"
-        },
-        "west": {
-          "texture": "#over"
-        }
-      },
-      "from": [
-        4,
-        0,
-        4
-      ],
-      "to": [
-        12,
-        16,
-        12
-      ]
-    }
-  ],
-  "render_type": "minecraft:cutout",
+  "parent": "ornamental:block/util/wall_post",
   "textures": {
-    "all": "twilightforest:block/ironwood_pattern",
-    "over": "twilightforest:block/ironwood_block",
-    "particle": "#all"
+    "bottom": "twilightforest:block/ironwood_block",
+    "side": "twilightforest:block/ironwood_block",
+    "top": "twilightforest:block/ironwood_block"
   }
 }

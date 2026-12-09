@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shapeless",
   "category": "redstone",
   "ingredients": [
-    {
-      "item": "doiamornament:steeleaf_door"
-    }
+    "doiamornament:steeleaf_door"
   ],
   "result": {
     "count": 2,

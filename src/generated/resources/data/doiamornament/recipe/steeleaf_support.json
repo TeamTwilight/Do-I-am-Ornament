@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shapeless",
   "category": "building",
   "ingredients": [
-    {
-      "item": "doiamornament:steeleaf_pole"
-    },
-    {
-      "item": "doiamornament:steeleaf_beam"
-    }
+    "doiamornament:steeleaf_pole",
+    "doiamornament:steeleaf_beam"
   ],
   "result": {
     "count": 2,

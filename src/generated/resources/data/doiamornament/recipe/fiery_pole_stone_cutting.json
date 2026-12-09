@@ -1,8 +1,6 @@
 {
   "type": "minecraft:stonecutting",
-  "ingredient": {
-    "item": "twilightforest:fiery_block"
-  },
+  "ingredient": "twilightforest:fiery_block",
   "result": {
     "count": 4,
     "id": "doiamornament:fiery_pole"

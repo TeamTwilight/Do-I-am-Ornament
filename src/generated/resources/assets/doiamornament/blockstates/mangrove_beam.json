@@ -430,7 +430,7 @@
     },
     {
       "apply": {
-        "model": "twilightforest:block/wood/planks/mangrove/mangrove_planks"
+        "model": "twilightforest:block/mangrove_planks"
       },
       "when": {
         "bottom_left": "true",

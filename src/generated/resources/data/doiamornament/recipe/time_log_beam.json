@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "#": {
-      "item": "doiamornament:time_log_slab"
-    }
+    "#": "doiamornament:time_log_slab"
   },
   "pattern": [
     "###"

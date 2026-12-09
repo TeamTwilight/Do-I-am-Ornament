@@ -2,19 +2,14 @@
   "type": "minecraft:crafting_shaped",
   "category": "redstone",
   "key": {
-    "#": {
-      "item": "twilightforest:carminite_block"
-    },
-    "/": {
-      "item": "twilightforest:carminite"
-    }
+    "#": "twilightforest:carminite_block",
+    "/": "twilightforest:carminite"
   },
   "pattern": [
     "/#/",
     "/#/"
   ],
   "result": {
-    "count": 1,
     "id": "doiamornament:carminite_fence_gate"
   }
 }

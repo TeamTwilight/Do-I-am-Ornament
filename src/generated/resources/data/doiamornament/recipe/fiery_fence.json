@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "#": {
-      "item": "twilightforest:fiery_block"
-    },
-    "/": {
-      "item": "twilightforest:fiery_ingot"
-    }
+    "#": "twilightforest:fiery_block",
+    "/": "twilightforest:fiery_ingot"
   },
   "pattern": [
     "#/#",

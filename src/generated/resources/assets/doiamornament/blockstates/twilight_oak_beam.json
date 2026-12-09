@@ -430,7 +430,7 @@
     },
     {
       "apply": {
-        "model": "twilightforest:block/wood/planks/twilight_oak/twilight_oak_planks"
+        "model": "twilightforest:block/twilight_oak_planks"
       },
       "when": {
         "bottom_left": "true",

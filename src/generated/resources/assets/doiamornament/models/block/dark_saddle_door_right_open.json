@@ -1,9 +1,8 @@
 {
   "parent": "ornamental:block/util/saddle_door_right_open",
-  "render_type": "minecraft:cutout",
   "textures": {
-    "bottom": "twilightforest:block/wood/trapdoor/darkwood_trapdoor",
-    "side": "twilightforest:block/wood/trapdoor/darkwood_trapdoor",
-    "top": "twilightforest:block/wood/trapdoor/darkwood_trapdoor"
+    "bottom": "twilightforest:block/dark_trapdoor",
+    "side": "twilightforest:block/dark_trapdoor",
+    "top": "twilightforest:block/dark_trapdoor"
   }
 }

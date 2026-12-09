@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "#": {
-      "item": "twilightforest:steeleaf_block"
-    },
-    "/": {
-      "item": "twilightforest:steeleaf_ingot"
-    }
+    "#": "twilightforest:steeleaf_block",
+    "/": "twilightforest:steeleaf_ingot"
   },
   "pattern": [
     "#/#",

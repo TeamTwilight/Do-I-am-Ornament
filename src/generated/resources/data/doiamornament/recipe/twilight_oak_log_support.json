@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shapeless",
   "category": "building",
   "ingredients": [
-    {
-      "item": "doiamornament:twilight_oak_log_pole"
-    },
-    {
-      "item": "doiamornament:twilight_oak_log_beam"
-    }
+    "doiamornament:twilight_oak_log_pole",
+    "doiamornament:twilight_oak_log_beam"
   ],
   "result": {
     "count": 2,

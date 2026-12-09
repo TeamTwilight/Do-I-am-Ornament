@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "redstone",
   "key": {
-    "#": {
-      "item": "doiamornament:arctic_fur_trapdoor"
-    }
+    "#": "doiamornament:arctic_fur_trapdoor"
   },
   "pattern": [
     "#",

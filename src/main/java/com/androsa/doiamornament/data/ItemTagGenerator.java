@@ -10,7 +10,6 @@ import net.minecraft.world.level.block.Block;
 import com.google.common.collect.Lists;
 import net.neoforged.neoforge.common.Tags;
 import net.neoforged.neoforge.common.data.BlockTagsProvider;
-import net.neoforged.neoforge.common.data.ExistingFileHelper;
 
 import java.util.List;
 import java.util.concurrent.CompletableFuture;
@@ -36,8 +35,8 @@ public class ItemTagGenerator extends OrnamentalItemTagProvider {
     public static final List<Supplier<? extends Block>> SADDLE_DOORS = Lists.newArrayList();
     public static final List<Supplier<? extends Block>> SUPPORTS = Lists.newArrayList();
 
-    public ItemTagGenerator(PackOutput output, CompletableFuture<HolderLookup.Provider> provider, BlockTagsProvider blocktags, ExistingFileHelper existingFileHelper) {
-        super(output, provider, DoIAmOrnamentMod.MODID, existingFileHelper, blocktags);
+    public ItemTagGenerator(PackOutput output, CompletableFuture<HolderLookup.Provider> provider, BlockTagsProvider blocktags) {
+        super(output, provider, DoIAmOrnamentMod.MODID, blocktags);
     }
 
     @Override

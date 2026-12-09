@@ -190,7 +190,7 @@
     },
     {
       "apply": {
-        "model": "twilightforest:block/wood/planks/time/time_planks"
+        "model": "twilightforest:block/time_planks"
       },
       "when": {
         "bottom_left": "true",

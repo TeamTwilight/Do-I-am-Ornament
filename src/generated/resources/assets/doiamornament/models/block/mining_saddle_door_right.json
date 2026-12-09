@@ -1,9 +1,8 @@
 {
   "parent": "ornamental:block/util/saddle_door_right",
-  "render_type": "minecraft:cutout",
   "textures": {
-    "bottom": "twilightforest:block/wood/trapdoor/mine_trapdoor",
-    "side": "twilightforest:block/wood/trapdoor/mine_trapdoor",
-    "top": "twilightforest:block/wood/trapdoor/mine_trapdoor"
+    "bottom": "twilightforest:block/mining_trapdoor",
+    "side": "twilightforest:block/mining_trapdoor",
+    "top": "twilightforest:block/mining_trapdoor"
   }
 }

@@ -1,8 +1,6 @@
 {
   "type": "minecraft:stonecutting",
-  "ingredient": {
-    "item": "twilightforest:ironwood_block"
-  },
+  "ingredient": "twilightforest:ironwood_block",
   "result": {
     "count": 2,
     "id": "doiamornament:ironwood_slab"

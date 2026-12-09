@@ -9,7 +9,7 @@ import net.minecraft.data.PackOutput;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.world.level.block.Block;
 import net.neoforged.neoforge.common.Tags;
-import net.neoforged.neoforge.common.data.ExistingFileHelper;
+import twilightforest.tags.TFBlockTags;
 
 import java.util.List;
 import java.util.concurrent.CompletableFuture;
@@ -41,8 +41,8 @@ public class BlockTagGenerator extends OrnamentalBlockTagProvider {
     public static final List<Supplier<? extends Block>> HOE = Lists.newArrayList();
     public static final List<Supplier<? extends Block>> PICKAXE = Lists.newArrayList();
 
-    public BlockTagGenerator(PackOutput output, CompletableFuture<HolderLookup.Provider> provider, ExistingFileHelper existingFileHelper) {
-        super(output, provider, DoIAmOrnamentMod.MODID, existingFileHelper);
+    public BlockTagGenerator(PackOutput output, CompletableFuture<HolderLookup.Provider> provider) {
+        super(output, provider, DoIAmOrnamentMod.MODID);
     }
 
     @Override
@@ -69,7 +69,7 @@ public class BlockTagGenerator extends OrnamentalBlockTagProvider {
         this.addToTag(ModTags.Blocks.SADDLE_DOORS, SADDLE_DOORS);
         this.addToTag(ModTags.Blocks.SUPPORTS, SUPPORTS);
         this.addToTag(BlockTags.BEACON_BASE_BLOCKS, BEACON_BASES);
-        this.addToTag(twilightforest.data.tags.BlockTagGenerator.PORTAL_DECO, PORTAL_DECO);
+        this.addToTag(TFBlockTags.PORTAL_DECO, PORTAL_DECO);
 
         this.addToTag(BlockTags.MINEABLE_WITH_AXE, AXE);
         this.addToTag(BlockTags.MINEABLE_WITH_HOE, HOE);

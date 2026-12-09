@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "#": {
-      "item": "twilightforest:dark_log"
-    },
-    "/": {
-      "item": "doiamornament:dark_log_slab"
-    }
+    "#": "twilightforest:dark_log",
+    "/": "doiamornament:dark_log_slab"
   },
   "pattern": [
     "#/#",

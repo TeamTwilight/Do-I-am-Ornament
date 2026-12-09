@@ -1,5 +1,6 @@
 {
   "parent": "minecraft:block/block",
+  "ambientocclusion": true,
   "display": {
     "gui": {
       "rotation": [
@@ -69,13 +70,13 @@
     {
       "faces": {
         "down": {
-          "texture": "#over"
+          "texture": "#overlay"
         },
         "east": {
-          "texture": "#over"
+          "texture": "#overlay"
         },
         "north": {
-          "texture": "#over",
+          "texture": "#overlay",
           "uv": [
             0.0,
             0.0,
@@ -84,14 +85,14 @@
           ]
         },
         "south": {
-          "texture": "#over"
+          "texture": "#overlay"
         },
         "up": {
-          "texture": "#over"
+          "texture": "#overlay"
         },
         "west": {
           "cullface": "west",
-          "texture": "#over"
+          "texture": "#overlay"
         }
       },
       "from": [
@@ -147,14 +148,14 @@
     {
       "faces": {
         "down": {
-          "texture": "#over"
+          "texture": "#overlay"
         },
         "east": {
           "cullface": "east",
-          "texture": "#over"
+          "texture": "#overlay"
         },
         "north": {
-          "texture": "#over",
+          "texture": "#overlay",
           "uv": [
             14.0,
             0.0,
@@ -163,13 +164,13 @@
           ]
         },
         "south": {
-          "texture": "#over"
+          "texture": "#overlay"
         },
         "up": {
-          "texture": "#over"
+          "texture": "#overlay"
         },
         "west": {
-          "texture": "#over"
+          "texture": "#overlay"
         }
       },
       "from": [
@@ -224,13 +225,13 @@
     {
       "faces": {
         "down": {
-          "texture": "#over"
+          "texture": "#overlay"
         },
         "east": {
-          "texture": "#over"
+          "texture": "#overlay"
         },
         "north": {
-          "texture": "#over",
+          "texture": "#overlay",
           "uv": [
             6.0,
             1.0,
@@ -239,13 +240,13 @@
           ]
         },
         "south": {
-          "texture": "#over"
+          "texture": "#overlay"
         },
         "up": {
-          "texture": "#over"
+          "texture": "#overlay"
         },
         "west": {
-          "texture": "#over"
+          "texture": "#overlay"
         }
       },
       "from": [
@@ -300,13 +301,13 @@
     {
       "faces": {
         "down": {
-          "texture": "#over"
+          "texture": "#overlay"
         },
         "east": {
-          "texture": "#over"
+          "texture": "#overlay"
         },
         "north": {
-          "texture": "#over",
+          "texture": "#overlay",
           "uv": [
             8.0,
             1.0,
@@ -315,13 +316,13 @@
           ]
         },
         "south": {
-          "texture": "#over"
+          "texture": "#overlay"
         },
         "up": {
-          "texture": "#over"
+          "texture": "#overlay"
         },
         "west": {
-          "texture": "#over"
+          "texture": "#overlay"
         }
       },
       "from": [
@@ -370,10 +371,10 @@
     {
       "faces": {
         "down": {
-          "texture": "#over"
+          "texture": "#overlay"
         },
         "north": {
-          "texture": "#over",
+          "texture": "#overlay",
           "uv": [
             2.0,
             7.0,
@@ -382,10 +383,10 @@
           ]
         },
         "south": {
-          "texture": "#over"
+          "texture": "#overlay"
         },
         "up": {
-          "texture": "#over"
+          "texture": "#overlay"
         }
       },
       "from": [
@@ -434,10 +435,10 @@
     {
       "faces": {
         "down": {
-          "texture": "#over"
+          "texture": "#overlay"
         },
         "north": {
-          "texture": "#over",
+          "texture": "#overlay",
           "uv": [
             2.0,
             1.0,
@@ -446,10 +447,10 @@
           ]
         },
         "south": {
-          "texture": "#over"
+          "texture": "#overlay"
         },
         "up": {
-          "texture": "#over"
+          "texture": "#overlay"
         }
       },
       "from": [
@@ -498,10 +499,10 @@
     {
       "faces": {
         "down": {
-          "texture": "#over"
+          "texture": "#overlay"
         },
         "north": {
-          "texture": "#over",
+          "texture": "#overlay",
           "uv": [
             10.0,
             7.0,
@@ -510,10 +511,10 @@
           ]
         },
         "south": {
-          "texture": "#over"
+          "texture": "#overlay"
         },
         "up": {
-          "texture": "#over"
+          "texture": "#overlay"
         }
       },
       "from": [
@@ -568,10 +569,10 @@
     {
       "faces": {
         "down": {
-          "texture": "#over"
+          "texture": "#overlay"
         },
         "north": {
-          "texture": "#over",
+          "texture": "#overlay",
           "uv": [
             10.0,
             7.0,
@@ -580,7 +581,7 @@
           ]
         },
         "south": {
-          "texture": "#over",
+          "texture": "#overlay",
           "uv": [
             10.0,
             7.0,
@@ -589,7 +590,7 @@
           ]
         },
         "up": {
-          "texture": "#over"
+          "texture": "#overlay"
         }
       },
       "from": [
@@ -604,10 +605,9 @@
       ]
     }
   ],
-  "render_type": "minecraft:cutout",
   "textures": {
     "all": "twilightforest:block/ironwood_pattern",
-    "over": "twilightforest:block/ironwood_block",
-    "particle": "#all"
+    "overlay": "twilightforest:block/ironwood_block",
+    "particle": "twilightforest:block/ironwood_pattern"
   }
 }

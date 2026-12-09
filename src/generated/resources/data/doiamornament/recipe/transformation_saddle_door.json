@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "redstone",
   "key": {
-    "#": {
-      "item": "twilightforest:transformation_trapdoor"
-    }
+    "#": "twilightforest:transformation_trapdoor"
   },
   "pattern": [
     "#",

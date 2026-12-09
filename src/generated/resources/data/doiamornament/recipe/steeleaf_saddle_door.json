@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "redstone",
   "key": {
-    "#": {
-      "item": "doiamornament:steeleaf_trapdoor"
-    }
+    "#": "doiamornament:steeleaf_trapdoor"
   },
   "pattern": [
     "#",

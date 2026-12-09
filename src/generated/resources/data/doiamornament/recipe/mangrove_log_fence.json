@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "#": {
-      "item": "twilightforest:mangrove_log"
-    },
-    "/": {
-      "item": "doiamornament:mangrove_log_slab"
-    }
+    "#": "twilightforest:mangrove_log",
+    "/": "doiamornament:mangrove_log_slab"
   },
   "pattern": [
     "#/#",

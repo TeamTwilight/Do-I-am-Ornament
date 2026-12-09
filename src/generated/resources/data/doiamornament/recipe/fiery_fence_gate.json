@@ -2,19 +2,14 @@
   "type": "minecraft:crafting_shaped",
   "category": "redstone",
   "key": {
-    "#": {
-      "item": "twilightforest:fiery_block"
-    },
-    "/": {
-      "item": "twilightforest:fiery_ingot"
-    }
+    "#": "twilightforest:fiery_block",
+    "/": "twilightforest:fiery_ingot"
   },
   "pattern": [
     "/#/",
     "/#/"
   ],
   "result": {
-    "count": 1,
     "id": "doiamornament:fiery_fence_gate"
   }
 }

@@ -430,7 +430,7 @@
     },
     {
       "apply": {
-        "model": "twilightforest:block/wood/planks/canopy/canopy_planks"
+        "model": "twilightforest:block/canopy_planks"
       },
       "when": {
         "bottom_left": "true",

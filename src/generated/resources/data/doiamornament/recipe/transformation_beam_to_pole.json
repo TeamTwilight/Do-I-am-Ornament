@@ -2,12 +2,9 @@
   "type": "minecraft:crafting_shapeless",
   "category": "building",
   "ingredients": [
-    {
-      "item": "doiamornament:transformation_beam"
-    }
+    "doiamornament:transformation_beam"
   ],
   "result": {
-    "count": 1,
     "id": "doiamornament:transformation_pole"
   }
 }
